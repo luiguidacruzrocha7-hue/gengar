@@ -1,0 +1,2 @@
+# gengar
+otimização six gengar
